@@ -5,83 +5,82 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Gladys Monzón | Asesoría Inmobiliaria PN-4215",
     whatsappPublicaciones: "994 135 860",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡✨ ¡Mi mejor carta de presentación es la forma en que trabajo!
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡 No olvides los gastos adicionales.
 
-🤝 Creo en la responsabilidad, la preparación y el compromiso con cada persona que deposita su confianza en mí.
+Al comprar una propiedad, considera también:
 
-📚 Me esfuerzo por mantenerme actualizada, aprender constantemente y ofrecer una atención cercana, honesta y profesional.
+✅ Gastos notariales y registrales.
+✅ Impuestos aplicables.
+✅ Mantenimiento mensual.
+✅ Posibles remodelaciones.
 
-💛 Porque la confianza no se promete, se demuestra con hechos en cada experiencia. 🔑`
+🔑 Planificar tu presupuesto completo te ayudará a evitar sorpresas y realizar una compra inteligente.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
-            copy: `🏡 ¡DÚPLEX EN VENTA EN SANTIAGO DE SURCO!
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🌳 ¡TERRENO EN VENTA EN PACHACÁMAC!
 
-💰 USD 240,000
+📍 Sector El Guayabo.
+💰 USD 359,000
 
-✨ Acogedor dúplex de 240 m², con ambientes amplios, excelente iluminación natural y una terraza privada ideal para compartir en familia.
+✅ Terreno plano y de forma casi rectangular.
+✅ Totalmente cercado.
+✅ Habilitación urbana inscrita en SUNARP.
+✅ Construcción existente para demoler.
+✅ Ubicado junto al terreno El Estadio.
 
-🛏️ 3 dormitorios + habitación adicional
-🚿 2 baños completos + baño de visitas
-🍽️ Cocina amplia con acabados modernos
-💻 Espacio ideal para home office
-🌿 Gran terraza privada con zona para parrilla
-🚗 2 cocheras paralelas + depósito
-🏢 Edificio exclusivo de solo 9 familias
+✨ Excelente oportunidad para desarrollar un proyecto residencial, recreativo o de inversión, sujeto a zonificación.`
+        },
 
-📍 Ubicado en el 3.er y 4.º piso, en excelente estado de conservación.`
+        {
+            tipo: "video",
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
+            copy: `🏡 ¡AMPLIA CASA EN VENTA EN SAN BORJA!
+
+📍 A una cuadra de la estación San Borja Sur.
+💰 USD 595,000
+
+📐 Área de terreno: 300 m²
+📐 Área construida: 405 m²
+
+✅ 7 dormitorios, 5 con baño incorporado.
+✅ 2 baños de visita.
+✅ Amplia sala-comedor y cocina.
+✅ Terraza techada y balcón.
+✅ 2 plantas más sótano.
+✅ Cochera para 3 a 4 autos.
+✅ Parámetros para 3 pisos.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `🏙️📈 ¡El mercado inmobiliario peruano podría cerrar el 2026 con cifras récord!
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🌊 ¡DEPARTAMENTO EN VENTA CON VISTA AL MAR!
 
-🏡 Según proyecciones de Scotiabank, la venta de viviendas nuevas en Lima superaría las 28,000 unidades, un crecimiento cercano al 15% frente al 2025.
+📍 Malecón de la Reserva – Miraflores, a pasos de Larcomar.
 
-🔎 ¿Qué impulsa esta tendencia?
+💰 USD 480,000 | 📐 207 m²
 
-✅ Mejores condiciones de financiamiento hipotecario.
-✅ Recuperación de la demanda de vivienda social.
-✅ Mayor colocación de créditos hipotecarios.
-✅ Condiciones favorables para nuevos proyectos.
-
-✨ ¡El sector inmobiliario muestra señales positivas de crecimiento!
-
-💬 ¿Crees que este impulso continuará en 2027?`
-        },
-
-        {
-            tipo: "video",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏙️ ¡DEPARTAMENTO AMOBLADO EN ALQUILER EN SAN ISIDRO!
-
-💰 USD 1,500 mensuales
-
-✨ Moderno departamento totalmente amoblado y equipado, ideal para ejecutivos y extranjeros que buscan comodidad y una excelente ubicación.
-
-🛏️ 2 dormitorios (principal con baño privado)
-🚿 3 baños completos
-🍽️ Cocina abierta y moderna
-🛋️ Sala acogedora y funcional
-🌇 Balcón con vista a la calle
-🪑 Totalmente amoblado y equipado
-
-📍 Calle Los Laureles, San Isidro, entre Av. 2 de Mayo y Javier Prado, cerca de Vivanda, bancos y comercios.
-
-💵 Arbitrios: S/ 29.72 mensuales.`
+✅ 3 dormitorios amplios.
+✅ Sala de estar o estudio.
+✅ Vista panorámica al océano.
+✅ Cocina con comedor de diario.
+✅ Lavandería, cuarto y baño de servicio.
+✅ Acabados de lujo y pisos de mármol.
+✅ Amplio estacionamiento.
+✅ 2 ascensores y seguridad 24/7.`
         }
     ]
 };
