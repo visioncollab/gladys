@@ -6,81 +6,76 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "994 135 860",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡 No olvides los gastos adicionales.
-
-Al comprar una propiedad, considera también:
-
-✅ Gastos notariales y registrales.
-✅ Impuestos aplicables.
-✅ Mantenimiento mensual.
-✅ Posibles remodelaciones.
-
-🔑 Planificar tu presupuesto completo te ayudará a evitar sorpresas y realizar una compra inteligente.`
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `🙏🌸 Que la Virgen María proteja a nuestras familias y nos acompañe con su amor en cada paso. ¡Feliz día! 💕`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🌳 ¡TERRENO EN VENTA EN PACHACÁMAC!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `🌊 DEPARTAMENTO EN VENTA | MALECÓN DE MIRAFLORES
 
-📍 Sector El Guayabo.
-💰 USD 359,000
+Vive frente al mar y disfruta de espectaculares atardeceres en una de las zonas más exclusivas de Lima, a pasos de Larcomar.
 
-✅ Terreno plano y de forma casi rectangular.
-✅ Totalmente cercado.
-✅ Habilitación urbana inscrita en SUNARP.
-✅ Construcción existente para demoler.
-✅ Ubicado junto al terreno El Estadio.
+📐 207 m² de amplios ambientes.
+🌅 Vista panorámica al océano Pacífico.
+🛏️ 3 dormitorios + sala de estar o estudio.
+🍽️ Cocina con comedor de diario.
+🧺 Lavandería, cuarto y baño de servicio.
+✨ Acabados de lujo y pisos de mármol.
+🚘 Amplio estacionamiento.
+🔒 Seguridad 24/7.
 
-✨ Excelente oportunidad para desarrollar un proyecto residencial, recreativo o de inversión, sujeto a zonificación.`
+💰 Precio de venta: USD 480,000
+
+📩 ¡Agenda tu visita y descubre una nueva forma de vivir frente al mar!`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🏡 ¡AMPLIA CASA EN VENTA EN SAN BORJA!
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏡 DEPARTAMENTO AMOBLADO EN ALQUILER | SAN ISIDRO
 
-📍 A una cuadra de la estación San Borja Sur.
-💰 USD 595,000
+Elegancia y comodidad en una ubicación privilegiada, ideal para ejecutivos y profesionales extranjeros.
 
-📐 Área de terreno: 300 m²
-📐 Área construida: 405 m²
+📍 Calle Los Laureles, cerca de Javier Prado y Av. 2 de Mayo.
 
-✅ 7 dormitorios, 5 con baño incorporado.
-✅ 2 baños de visita.
-✅ Amplia sala-comedor y cocina.
-✅ Terraza techada y balcón.
-✅ 2 plantas más sótano.
-✅ Cochera para 3 a 4 autos.
-✅ Parámetros para 3 pisos.`
+🛏️ 2 dormitorios.
+🛁 3 baños completos.
+🍽️ Cocina abierta y moderna.
+🌿 Balcón con vista a la calle.
+✨ Totalmente amoblado y equipado.
+
+💰 Alquiler mensual: USD 1,500
+📋 Arbitrios: S/ 29.72 mensuales.
+
+📩 ¡Contáctame y agenda tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🌊 ¡DEPARTAMENTO EN VENTA CON VISTA AL MAR!
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `📐 ¿MÁS METROS CUADRADOS SIGNIFICAN UNA MEJOR PROPIEDAD?
 
-📍 Malecón de la Reserva – Miraflores, a pasos de Larcomar.
+No necesariamente. Una buena distribución puede ofrecer mayor comodidad que un inmueble de mayor tamaño.
 
-💰 USD 480,000 | 📐 207 m²
+Antes de comprar, considera:
 
-✅ 3 dormitorios amplios.
-✅ Sala de estar o estudio.
-✅ Vista panorámica al océano.
-✅ Cocina con comedor de diario.
-✅ Lavandería, cuarto y baño de servicio.
-✅ Acabados de lujo y pisos de mármol.
-✅ Amplio estacionamiento.
-✅ 2 ascensores y seguridad 24/7.`
+✅ Aprovechamiento de los espacios.
+✅ Iluminación y ventilación natural.
+✅ Distribución de los ambientes.
+✅ Espacios de almacenamiento.
+✅ Funcionalidad para tu estilo de vida.
+
+🏡 El verdadero valor de una vivienda no está solo en sus metros cuadrados, sino en cómo los aprovechas.`
         }
     ]
 };
