@@ -6,76 +6,79 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "994 135 860",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
+    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 8 de diciembre",
-            imagenes: ["img/8.jpg"],
-            copy: `🙏🌸 Que la Virgen María proteja a nuestras familias y nos acompañe con su amor en cada paso. ¡Feliz día! 💕`
+            diaSemana: "Martes 15 de diciembre",
+            imagenes: ["img/15.jpg"],
+            copy: `🏡 Una buena asesoría comienza antes de la primera visita.
+
+Conocer tus prioridades, presupuesto y necesidades me permite orientar mejor la búsqueda y aprovechar cada visita.
+
+🤝 Mi compromiso es ayudarte a encontrar la propiedad adecuada y tomar decisiones con claridad y confianza.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 10 de diciembre",
-            imagenes: ["img/10.jpg"],
-            copy: `🌊 DEPARTAMENTO EN VENTA | MALECÓN DE MIRAFLORES
+            diaSemana: "Jueves 17 de diciembre",
+            imagenes: ["img/17.jpg"],
+            copy: `Alquilo un mini flat en Lince LIMITE con San Isidro 
 
-Vive frente al mar y disfruta de espectaculares atardeceres en una de las zonas más exclusivas de Lima, a pasos de Larcomar.
+🌈 Ideal para ejecutivos que buscan lugar céntrico y tener seguridad.
 
-📐 207 m² de amplios ambientes.
-🌅 Vista panorámica al océano Pacífico.
-🛏️ 3 dormitorios + sala de estar o estudio.
-🍽️ Cocina con comedor de diario.
-🧺 Lavandería, cuarto y baño de servicio.
-✨ Acabados de lujo y pisos de mármol.
-🚘 Amplio estacionamiento.
-🔒 Seguridad 24/7.
+Precio $800
 
-💰 Precio de venta: USD 480,000
+📍Av. Arequipa 2562 - 901
 
-📩 ¡Agenda tu visita y descubre una nueva forma de vivir frente al mar!`
+🏢 Edificio con ambientes comunes : zona de estacionamiento de bicis, azotea con parrilla, salita de estar o trabajo , gym 
+
+AC : 62 m2
+Equipado y amoblado 
+
+🔹3 dormitorios (uno podría convertirse en escritorio)
+🔹2 baños completos 
+🔹Centro de lavado 
+🔹Gas Calidda 
+
+1 estacionamiento 🚘`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 11 de diciembre",
-            imagenes: ["img/11.jpg"],
-            copy: `🏡 DEPARTAMENTO AMOBLADO EN ALQUILER | SAN ISIDRO
+            diaSemana: "Viernes 18 de diciembre",
+            imagenes: ["img/18.jpg"],
+            copy: `Una buena elección también se construye después de la visita.
+🏡 ¿Qué hacer después de visitar una propiedad?
 
-Elegancia y comodidad en una ubicación privilegiada, ideal para ejecutivos y profesionales extranjeros.
+Antes de tomar una decisión, anota tus impresiones y evalúa estos aspectos:
 
-📍 Calle Los Laureles, cerca de Javier Prado y Av. 2 de Mayo.
+📍 Ubicación y conectividad.
+🏠 Distribución y funcionalidad.
+💰 Precio y presupuesto.
+🔎 Detalles pendientes por verificar.
 
-🛏️ 2 dormitorios.
-🛁 3 baños completos.
-🍽️ Cocina abierta y moderna.
-🌿 Balcón con vista a la calle.
-✨ Totalmente amoblado y equipado.
+Comparar tus opciones con calma te ayudará a evitar decisiones impulsivas.
 
-💰 Alquiler mensual: USD 1,500
-📋 Arbitrios: S/ 29.72 mensuales.
-
-📩 ¡Contáctame y agenda tu visita!`
+🔑 Una buena elección también se construye después de la visita.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 12 de diciembre",
-            imagenes: ["img/12.jpg"],
-            copy: `📐 ¿MÁS METROS CUADRADOS SIGNIFICAN UNA MEJOR PROPIEDAD?
+            diaSemana: "Sábado 19 de diciembre",
+            imagenes: ["img/19.jpg"],
+            copy: `🌿 TERRENO EN VENTA | PACHACÁMAC
+💰 USD 304,000
 
-No necesariamente. Una buena distribución puede ofrecer mayor comodidad que un inmueble de mayor tamaño.
+Ubicado en El Guayabo, junto al terreno El Estadio, en un entorno natural con potencial de desarrollo.
 
-Antes de comprar, considera:
+▪️ Terreno plano y totalmente cercado.
+▪️ Forma casi rectangular.
+▪️ Zona agrícola.
+▪️ Casa existente para demoler.
+▪️ Habilitación urbana registrada en SUNARP, según la descripción.
 
-✅ Aprovechamiento de los espacios.
-✅ Iluminación y ventilación natural.
-✅ Distribución de los ambientes.
-✅ Espacios de almacenamiento.
-✅ Funcionalidad para tu estilo de vida.
-
-🏡 El verdadero valor de una vivienda no está solo en sus metros cuadrados, sino en cómo los aprovechas.`
+📲 ¡Contáctame y agenda tu visita!`
         }
     ]
 };
